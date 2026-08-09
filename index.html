@@ -1,0 +1,838 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>SpiderVerse Writings</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Bangers&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+    box-sizing:border-box;
+    margin:0;
+    padding:0;
+}
+
+body{
+    font-family:'Poppins',sans-serif;
+    background:#111;
+    color:#111;
+
+    background-image:
+        radial-gradient(#333 1px,transparent 1px);
+
+    background-size:22px 22px;
+}
+
+
+/* HEADER */
+
+header{
+    background:
+        linear-gradient(
+            135deg,
+            #f21d45,
+            #c90036 45%,
+            #087cff
+        );
+
+    color:white;
+    text-align:center;
+
+    padding:35px 20px;
+
+    border-bottom:5px solid #ffe600;
+
+    box-shadow:
+        0 7px 0 #000;
+}
+
+header h1{
+    font-family:'Bangers',cursive;
+
+    font-size:4.5rem;
+
+    letter-spacing:5px;
+
+    text-shadow:
+        5px 5px 0 #000;
+}
+
+header p{
+    font-weight:700;
+    letter-spacing:2px;
+}
+
+
+/* MAIN */
+
+.container{
+    width:min(1100px,94%);
+    margin:40px auto;
+}
+
+
+/* INTRO */
+
+.intro{
+    background:white;
+
+    border:4px solid black;
+    border-radius:20px;
+
+    padding:30px;
+
+    margin-bottom:35px;
+
+    box-shadow:
+        9px 9px 0 black;
+}
+
+.intro h2{
+    font-family:'Bangers',cursive;
+
+    font-size:3rem;
+
+    color:#f21d45;
+
+    margin-bottom:5px;
+}
+
+
+/* WRITING GRID */
+
+.writings{
+
+    display:grid;
+
+    grid-template-columns:
+        repeat(
+            auto-fit,
+            minmax(290px,1fr)
+        );
+
+    gap:30px;
+}
+
+
+/* CARD */
+
+.card{
+
+    background:white;
+
+    border:4px solid black;
+
+    border-radius:20px;
+
+    overflow:hidden;
+
+    box-shadow:
+        8px 8px 0 black;
+
+    transition:.25s;
+}
+
+.card:hover{
+
+    transform:
+        translateY(-8px)
+        rotate(-1deg);
+}
+
+
+/* CARD HEADER */
+
+.card-header{
+
+    padding:20px;
+
+    color:white;
+
+    background:
+        linear-gradient(
+            135deg,
+            #f21d45,
+            #087cff
+        );
+
+    border-bottom:4px solid black;
+}
+
+.card-header span{
+
+    font-size:.75rem;
+
+    font-weight:800;
+
+    letter-spacing:1px;
+}
+
+.card-header h2{
+
+    font-family:'Bangers',cursive;
+
+    font-size:2.2rem;
+
+    margin-top:5px;
+
+    letter-spacing:1px;
+}
+
+
+/* CARD CONTENT */
+
+.card-content{
+
+    padding:22px;
+
+    line-height:1.7;
+}
+
+.card-content p{
+
+    margin-bottom:18px;
+}
+
+
+/* READ BUTTON */
+
+.read{
+
+    background:#ffe600;
+
+    color:#111;
+
+    border:3px solid black;
+
+    border-radius:10px;
+
+    padding:10px 18px;
+
+    font-weight:800;
+
+    cursor:pointer;
+
+    box-shadow:
+        4px 4px 0 black;
+
+    transition:.15s;
+}
+
+.read:hover{
+
+    transform:
+        translate(2px,2px);
+
+    box-shadow:
+        2px 2px 0 black;
+}
+
+
+/* FULL ARTICLE */
+
+.full{
+
+    display:none;
+
+    background:white;
+
+    border:4px solid black;
+
+    border-radius:20px;
+
+    padding:35px;
+
+    box-shadow:
+        9px 9px 0 black;
+}
+
+.full.active{
+    display:block;
+}
+
+.full h1{
+
+    font-family:'Bangers',cursive;
+
+    font-size:3.5rem;
+
+    color:#f21d45;
+
+    margin:20px 0;
+}
+
+.full .text{
+
+    white-space:pre-wrap;
+
+    line-height:1.9;
+
+    font-size:1.05rem;
+}
+
+
+/* BACK BUTTON */
+
+.back{
+
+    background:#111;
+
+    color:white;
+
+    border:3px solid black;
+
+    border-radius:10px;
+
+    padding:10px 18px;
+
+    font-weight:800;
+
+    cursor:pointer;
+}
+
+
+/* FOOTER */
+
+footer{
+
+    text-align:center;
+
+    color:#aaa;
+
+    padding:40px 20px;
+}
+
+
+/* MOBILE */
+
+@media(max-width:650px){
+
+    header h1{
+        font-size:3rem;
+    }
+
+    .intro h2{
+        font-size:2.3rem;
+    }
+
+    .full h1{
+        font-size:2.6rem;
+    }
+
+}
+
+</style>
+</head>
+
+
+<body>
+
+
+<!-- HEADER -->
+
+<header>
+
+    <h1>
+        SPIDERVERSE WRITINGS
+    </h1>
+
+    <p>
+        MAGAZINE • LETTER • REPORT • STORY
+    </p>
+
+</header>
+
+
+
+<main class="container">
+
+
+<!-- INTRO -->
+
+<section class="intro">
+
+    <h2>
+        Welcome to my writing corner.
+    </h2>
+
+    <p>
+        A collection of my writing — from magazine
+        articles and formal reports to letters and stories.
+    </p>
+
+</section>
+
+
+
+<!-- WRITINGS -->
+
+<section id="home" class="writings">
+
+
+    <!-- MAGAZINE -->
+
+    <article class="card">
+
+        <div class="card-header">
+
+            <span>
+                MAGAZINE ARTICLE
+            </span>
+
+            <h2>
+                The City After Dark
+            </h2>
+
+        </div>
+
+        <div class="card-content">
+
+            <p>
+                When the sun disappears, a city does not
+                simply go to sleep. It changes character.
+            </p>
+
+            <button
+                class="read"
+                onclick="openWriting('magazine')"
+            >
+                Read Article →
+            </button>
+
+        </div>
+
+    </article>
+
+
+
+    <!-- LETTER -->
+
+    <article class="card">
+
+        <div class="card-header">
+
+            <span>
+                LETTER
+            </span>
+
+            <h2>
+                A Letter to the Future
+            </h2>
+
+        </div>
+
+        <div class="card-content">
+
+            <p>
+                Dear Future Me, I hope you remember
+                the things that mattered...
+            </p>
+
+            <button
+                class="read"
+                onclick="openWriting('letter')"
+            >
+                Read Letter →
+            </button>
+
+        </div>
+
+    </article>
+
+
+
+    <!-- REPORT -->
+
+    <article class="card">
+
+        <div class="card-header">
+
+            <span>
+                REPORT
+            </span>
+
+            <h2>
+                Report on School Activities
+            </h2>
+
+        </div>
+
+        <div class="card-content">
+
+            <p>
+                A report covering the objectives,
+                activities, participation and outcome
+                of a school event.
+            </p>
+
+            <button
+                class="read"
+                onclick="openWriting('report')"
+            >
+                Read Report →
+            </button>
+
+        </div>
+
+    </article>
+
+
+
+    <!-- STORY -->
+
+    <article class="card">
+
+        <div class="card-header">
+
+            <span>
+                SHORT STORY
+            </span>
+
+            <h2>
+                The Last Train
+            </h2>
+
+        </div>
+
+        <div class="card-content">
+
+            <p>
+                At 11:47 p.m., the station clock stopped.
+                That was when Arjun realised something
+                was different.
+            </p>
+
+            <button
+                class="read"
+                onclick="openWriting('story')"
+            >
+                Read Story →
+            </button>
+
+        </div>
+
+    </article>
+
+</section>
+
+
+
+<!-- =========================
+     FULL MAGAZINE ARTICLE
+========================= -->
+
+<section
+    id="magazine"
+    class="full"
+>
+
+<button
+    class="back"
+    onclick="goHome()"
+>
+    ← Back
+</button>
+
+<h1>
+    The City After Dark
+</h1>
+
+<div class="text">
+
+When the sun disappears, a city does not simply go to sleep. It changes character.
+
+Streets become quieter, shop signs glow brighter and ordinary places suddenly feel like scenes from another world.
+
+There is something fascinating about seeing familiar places after dark. A road that seemed ordinary in the afternoon can suddenly feel mysterious under a row of streetlights.
+
+Cafés fill with conversations, vehicles move like streams of light and windows become small rectangles of warmth.
+
+Yet the night also reveals a different side of the city.
+
+Workers begin their shifts while most people are heading home. Street vendors prepare their final meals. Cleaners, security guards and drivers keep everything moving long after the crowds have disappeared.
+
+Perhaps that is what makes a city beautiful after dark: it reminds us that every place has stories happening at the same time.
+
+We only see a tiny part of them.
+
+The next time you find yourself outside after sunset, look around.
+
+The city may be quieter, but it certainly is not asleep.
+
+</div>
+
+</section>
+
+
+
+<!-- =========================
+     FULL LETTER
+========================= -->
+
+<section
+    id="letter"
+    class="full"
+>
+
+<button
+    class="back"
+    onclick="goHome()"
+>
+    ← Back
+</button>
+
+<h1>
+    A Letter to the Future
+</h1>
+
+<div class="text">
+
+Dear Future Me,
+
+I hope you remember the things that mattered before everything became complicated.
+
+I hope you remember the excitement of starting something new, the mistakes that taught you more than success ever could, and the people who made ordinary days memorable.
+
+Do not become so focused on reaching the next destination that you forget to enjoy where you are.
+
+Keep learning.
+
+Keep asking questions.
+
+Keep trying things even when you are not sure you will be good at them.
+
+Most importantly, remember that progress is not always obvious.
+
+Sometimes simply continuing is an achievement.
+
+If you ever feel lost, look back at how far you have travelled.
+
+The person writing this letter believed you could make it.
+
+So keep going.
+
+Yours sincerely,
+
+Your younger self
+
+</div>
+
+</section>
+
+
+
+<!-- =========================
+     FULL REPORT
+========================= -->
+
+<section
+    id="report"
+    class="full"
+>
+
+<button
+    class="back"
+    onclick="goHome()"
+>
+    ← Back
+</button>
+
+<h1>
+    Report on School Activities
+</h1>
+
+<div class="text">
+
+INTRODUCTION
+
+The school organised a special activity day to encourage students to work together, develop confidence and participate beyond the classroom.
+
+ACTIVITIES
+
+Students took part in team games, creative challenges, presentations and short competitions.
+
+Each activity was designed to encourage communication and cooperation.
+
+PARTICIPATION
+
+The event received strong participation from students across different classes.
+
+Teams were formed so that students had opportunities to work with people they might not normally interact with.
+
+OUTCOME
+
+The activity was successful.
+
+Students demonstrated enthusiasm and cooperation, while teachers were able to observe strong leadership and teamwork.
+
+RECOMMENDATIONS
+
+Future events could include more student-led activities and additional time for creative presentations.
+
+A short feedback session could also be introduced so students can suggest improvements.
+
+CONCLUSION
+
+Overall, the activity day achieved its objectives and provided students with an enjoyable opportunity to learn important skills outside the normal classroom environment.
+
+</div>
+
+</section>
+
+
+
+<!-- =========================
+     FULL STORY
+========================= -->
+
+<section
+    id="story"
+    class="full"
+>
+
+<button
+    class="back"
+    onclick="goHome()"
+>
+    ← Back
+</button>
+
+<h1>
+    The Last Train
+</h1>
+
+<div class="text">
+
+At 11:47 p.m., the station clock stopped.
+
+Arjun noticed it while sitting alone on the wooden bench at Platform Three.
+
+The station was almost empty, and the rain had turned the tracks into long silver lines.
+
+The last train was supposed to arrive at 11:50.
+
+11:48.
+
+11:49.
+
+The clock did not move.
+
+Then, in the distance, a single light appeared.
+
+Arjun stood.
+
+There was no sound of an engine.
+
+No announcement.
+
+Just the light growing brighter until a train quietly rolled into the station.
+
+The doors opened.
+
+Inside, every seat was empty.
+
+He hesitated before stepping aboard.
+
+As soon as he did, the doors closed and the train began moving.
+
+Outside the window, the station disappeared.
+
+Then Arjun noticed something strange.
+
+Every station they passed looked familiar.
+
+His old school.
+
+The park near his childhood home.
+
+The street where he had learned to ride a bicycle.
+
+Places he had not seen in years.
+
+At the final stop, the doors opened.
+
+A small sign read:
+
+"YOU CAN'T CHANGE THE PAST.
+BUT YOU CAN CHOOSE WHAT YOU DO NEXT."
+
+Arjun stepped onto the platform.
+
+Behind him, the train vanished.
+
+For the first time in a long while, he smiled.
+
+Then he walked home.
+
+</div>
+
+</section>
+
+
+</main>
+
+
+<footer>
+
+    🕸️ SpiderVerse Writings 🕸️
+
+</footer>
+
+
+
+<script>
+
+function openWriting(id){
+
+    document.getElementById("home").style.display="none";
+
+    document
+        .querySelectorAll(".full")
+        .forEach(section => {
+
+            section.classList.remove("active");
+
+        });
+
+    document
+        .getElementById(id)
+        .classList.add("active");
+
+    window.scrollTo({
+        top:0,
+        behavior:"smooth"
+    });
+
+}
+
+
+function goHome(){
+
+    document
+        .querySelectorAll(".full")
+        .forEach(section => {
+
+            section.classList.remove("active");
+
+        });
+
+    document.getElementById("home")
+        .style.display="grid";
+
+    window.scrollTo({
+        top:0,
+        behavior:"smooth"
+    });
+
+}
+
+</script>
+
+
+</body>
+</html>
